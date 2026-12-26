@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-import './App.css'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import Home from './pages/Home'
@@ -45,7 +44,7 @@ function App() {
     default: page = <Home />
   }
 
-  return <><Header /><div key={path}>{page}</div><Footer /></>
+  return <div className="min-h-screen overflow-x-clip"><Header /><div key={path}>{page}</div><Footer /></div>
 }
 
 export default App
